@@ -1,0 +1,1 @@
+This is the implementation in a default C++ project
