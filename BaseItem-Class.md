@@ -1,7 +1,7 @@
 ## InventoryLib::BaseItem
 This is the item that gets added to the inventory. You can choose to use it or inherit from to create your own items or, if you can't use the BaseItem nor inherit from it you can use your own items and create BaseItems based off of your items and compare these created items to your items to know where which item lies.
 
-## Members
+## [Members](#BaseItem-Members)
 | Type | Definition | Default Value | Description |
 | ---- | ---------- | ------------- | ----------- |
 | std::string | name | "None" | Can be used to identify items or to show in-game. Can be changed. Items with different Names but same IDs can't be stacked |
@@ -10,3 +10,5 @@ This is the item that gets added to the inventory. You can choose to use it or i
 | const int | stackSize | 64 | Limits the amount of items each item stack can handle. Gets set on construction and cannot be changed. Don't set below 1! |
 | int | currentStack | 1 | The amount of items currently in the stack of items. If stackSize is reached no more items can be added. This limit is not enforced and can get ignored when setting the stack size directly. |
 | float | weightPerItem | 0.0f | If you require item weight this is the way to set it. This value is the weight a single item weighs and does **not** give the weight of the whole item stack |
+
+
