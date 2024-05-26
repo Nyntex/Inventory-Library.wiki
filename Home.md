@@ -1,6 +1,10 @@
 # Inventory Library Wiki
 This is the wiki for all your referencing needs 
 
+## Guides
+- [Implementing the library into a default C++ project]()
+- [Implementing the library into an Unreal Engine project]()
+
 ## Features
 - Adding And Removing Items
 - Sorting
