@@ -14,7 +14,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 
 ## [ ](#BaseItem-Methods)Methods
 | Type | Definition | Parameter | Description |
-| ---- | ---------- | ----------- |
+| ---- | ---------- | --------- | ----------- | 
 | virtual bool | IsValid | - | Description |
 | Type | Definition | Parameter | Description |
 | Type | Definition | Parameter | Description |
