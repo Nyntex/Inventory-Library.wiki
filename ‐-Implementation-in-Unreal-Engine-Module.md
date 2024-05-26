@@ -1,0 +1,1 @@
+This shows how to implement the library into an Unreal Engine module
