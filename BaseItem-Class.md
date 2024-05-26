@@ -15,6 +15,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 ## [ ](#BaseItem-Methods)Methods
 | Type | Definition | Parameter | Description |
 | ---- | ---------- | --------- | ----------- | 
-| virtual bool | IsValid | - | Description |
-| Type | Definition | Parameter | Description |
+| virtual bool | IsValid const | - | returns rather or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
+| virtual bool | IsStackFull const | - | returns whether or not the currentStack equals exactly the max stack size. If you decided to go over the limit it's your own fault. |
+| virtual float | WeightOfStack const | - | returns the currentStack * [weightPerItem]() |
 | Type | Definition | Parameter | Description |
