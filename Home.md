@@ -1,7 +1,7 @@
 # Inventory Library Wiki
 This is the wiki for all your referencing needs 
 
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| Class | Header File | Source File |
+| ----------- | ----------- | ----------- |
+| Inventory | Inventory.h | Inventory.cpp |
+| BaseItem | BaseItem.h | BaseItem.cpp |
