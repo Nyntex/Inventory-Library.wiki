@@ -12,5 +12,5 @@ These are the classes you can access in your project.
 
 | Class | Header File | Source File |
 | ----------- | ----------- | ----------- |
-| [Inventory]() | [Inventory.h](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/Inventory.h) | [Inventory.cpp](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/InventoryLib.cpp) |
-| [BaseItem]() | [BaseItem.h]() | [BaseItem.cpp]() |
+| [Inventory]() | [Inventory.h](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/Inventory.h) | [Inventory.cpp](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/Inventory.cpp) |
+| [BaseItem]() | [BaseItem.h](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/BaseItem.h) | [BaseItem.cpp](https://github.com/Nyntex/Inventory-Library/blob/main/InventoryLib/BaseItem.cpp) |
