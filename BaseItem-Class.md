@@ -3,4 +3,5 @@ This is the item that gets added to the inventory. You can choose to use it or i
 
 ## Members
 | Type | Definition | Default Value | Description |
+| --- | --- | --- | --- |
 | std::string | name | "None" |  |
