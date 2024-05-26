@@ -3,7 +3,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 
 ## Members
 | Type | Definition | Default Value | Description |
-| --- | --- | --- | --- |
+| ------------- | --- | --- | --- |
 | std::string | name | "None" | Can be used to identify items or to show in-game. Can be changed. Items with different Names but same IDs can't be stacked |
 | const std::string | ID | "000000-000000-000000" | Identification string that gets set on construction. This is to identify items, if one item has the same id as another they should be the same item. |
 | const std::string | tag | "None" | The item tag or type. Used if inventories should only be able to carry specific item types. Gets set on construction and cannot be changed.|
