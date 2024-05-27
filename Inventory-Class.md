@@ -5,7 +5,7 @@
 
 class YourClass
 {
-    Inventory name;
+    InventoryLib::Inventory name;
 }
 ```
 
