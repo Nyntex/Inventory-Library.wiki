@@ -33,17 +33,11 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | Accessability | Type | Name | Parameter | Description |
 | ------------- | ---- | ---- | ------------- | ----------- |
 | public | virtual bool | SetSlotCount | int newSlotCount | Changes the amount of items in the inventory. When Auto-Resize is enabled this won't work properly, also this can not change the value in the maxSlots variable. This is used when the player can unlock new slots, this way the inventory can both show the max amount of slots as well as the available slots. Best to not use Auto-Resize with this. Return whether resizing succeded or was not possible. |
-
 | public | virtual bool | AddItem | BaseItem* item | Adds the item to wherever possible. It first tries to add it to an existing item stack of the same item and if that is not possible it will create a new item stack. Returns whether it added the item or not. |
-
 | public | virtual bool | AddItemInSlot | BaseItem* item, <br>int slot | Tries to add the item to the given slot. If the slot already contains the same item it tries to increase it's stack. If the item stack that gets put in is too big for the slot it does not get added. Returns whether or not the item was added or not. |
-
 | public | virtual bool | RemoveItem | BaseItem* item, <br>int amount = -1 | Tries to remove an equal item to that given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove given item and amount. |
-
 | public | virtual bool | RemoveItemInSlot | int slot, <br>int amount = -1 | Tries to remove the item in the slot given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove item in that slot and amount. |
-
 | public | virtual void | Sort | std::function\<bool\><br>(const SharedPtrBaseItem&, const SharedPtrBaseItem&) <br>comparison | Sorts the inventory with the given sorting function. Uses a bubble sort, so item two will be in the slot+1 of item one. This is useful if BaseItem gets inherited and used to have more ways of sorting that the user can make themselves. |
-
 | public | virtual void | SortByName | bool ascending | Sorts the inventory using the sort function and checking the names. Ascending goes from a-z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByTag | bool ascending | Sorts the inventory using the sort function and checking the tags. Ascending goes from a->z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByStack | bool ascending | Sorts the inventory using the sort function and checking the current stack. Ascending goes from low->high, descending from high->low. If the inventory was already sorted it will use the cached version. |
@@ -53,7 +47,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual void | MoveItemToSlot | int itemPos, <br>int newItemPos | Places the item from itemPos into the slot of newItemPos and the item from newitemPos to itemPos. |
 | public | virtual void | ClearPresortedVectors | - | Helper function. Invalidates all presorted vectors. Gets automatically called when adding or removing items. |
 | public | virtual <br>SharedPtrBaseItem const | GetItemInSlot | int slot | Returns the item in the given slot or null if the item does not exist or the given slot is out of range. |
-| public | virtual float const | GetCurrentCarryingWeight | - | Only useful when using weight. Returns the total weight of all items combined. |
+| public | virtual float const | GetCurrent<br>CarryingWeight | - | Only useful when using weight. Returns the total weight of all items combined. |
 | public | virtual std::string const | GetInventoryStructure | bool readable = true | Returns all items in the inventory as string. Good for validation that all items are showing. Can be used for serialization. |
 | public | virtual std::string const | GetItemAsString | BaseItem item, <br>bool readable | Extended Call for [BaseItem.GetAsString](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#-methods) |
 | public | virtual std::vector<br>\<int\> const | FindItem | BaseItem* item, <br>bool allowFullStacks = true | Tries to find items that equal the given item, ignoring the current amount of items on that stack. Returns an empty vector when no matching item was found. |
