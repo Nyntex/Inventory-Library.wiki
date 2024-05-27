@@ -26,12 +26,12 @@ This is the item that gets added to the inventory. You can choose to use it or i
 
 <br><br>
 ## Constructors
-default constructor
+Default Constructor
 ```c++
 BaseItem(); 
 ```
 <br><br>
-copy constructor
+Copy Constructor
 ```c++
 BaseItem
 (
@@ -39,7 +39,7 @@ BaseItem
 );
 ```
 <br><br>
-constructor with arguments
+Constructor with arguments
 ```c++
 BaseItem
 (
@@ -53,7 +53,7 @@ BaseItem
 ```
 
 <br><br>
-## Available operator
+## Available Operators
 
 ```c++
 virtual bool operator== (const BaseItem& rhs);
