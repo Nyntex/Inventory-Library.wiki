@@ -23,11 +23,11 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | private | float | weight | 0.0f | The weight of the inventory itself, useful to resemble bags, chests etc. that each weigh a different amount |
 | private | UniquePtrBaseItemVector | items | - | This is the actual inventory where all items lie. This inventory gets sorted and accessed whenever new items get added or items get removed. |
 | private | bool | lastNameSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory.  |
-| private | UniquePtrBaseItemVector | itemsSortedByName | - | Description |
+| private | UniquePtrBaseItemVector | itemsSortedByName | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 | private | bool | lastTagSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| private | UniquePtrBaseItemVector | itemsSortedByTag | - | Description |
+| private | UniquePtrBaseItemVector | itemsSortedByTag | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 | private | bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| private | UniquePtrBaseItemVector | itemsSortedByStack | - | Description |
+| private | UniquePtrBaseItemVector | itemsSortedByStack | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 
 ## Methods
 | Accessability | Type | Name | Parameter | Description |
