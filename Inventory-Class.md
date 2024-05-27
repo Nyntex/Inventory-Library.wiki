@@ -9,9 +9,9 @@ Any object that should carry an inventory needs this as a variable. The inventor
 ## Typedefs
 | Original | Typedef |
 | -------- | ------- |
-| std::shared_ptr\<BaseItem\> | SharedPtrBaseItem |
-| std::vector\<SharedPtrBaseItem\> | BaseItemVector |
-| std::unique_ptr\<BaseItemVector\> | UniquePtrBaseItemVector |
+| std::shared_ptr\<BaseItem\> | [](#Inventory-SharedPtrBaseItem)SharedPtrBaseItem |
+| std::vector\<SharedPtrBaseItem\> | [](#Inventory-BaseItemVector)BaseItemVector |
+| std::unique_ptr\<BaseItemVector\> | [](#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector |
 
 
 ## Members
