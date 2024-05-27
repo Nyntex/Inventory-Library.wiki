@@ -5,7 +5,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 ```c++
 #include "Inventory.h"
 ```
-
+<br><br>
 ## Typedefs
 | Original | Typedef |
 | -------- | ------- |
@@ -13,7 +13,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | std::vector\<SharedPtrBaseItem\> | BaseItemVector |
 | std::unique_ptr\<BaseItemVector\> | UniquePtrBaseItemVector |
 
-
+<br><br>
 ## Protected Members
 | Type | Name | Default Value | Description |
 | ---- | ---- | ------------- | ----------- |
@@ -28,6 +28,8 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | UniquePtrBaseItemVector | itemsSortedByTag | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 | bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
 | UniquePtrBaseItemVector | itemsSortedByStack | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
+
+<br><br>
 
 ## Public Methods
 | Type | Name | Parameter | Description |
@@ -59,10 +61,37 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | virtual bool const | IsItemInSlotValid | int slot | Returns false when the parameter is out of range of the inventory and when the item is either a nullptr or a broken item, like having a currentStack of \<1 |
 | virtual bool const | IsSlotValid | int slot | Returns whether or not the slot is in range or not. |
 
+<br><br>
+## Constructors
+constructor with arguments
+```c++
+Inventory
+(
+    int newSlotCount = 1, 
+    float newWeight = -1, 
+    int maxSlots = -1, 
+    bool newAutoResize = false, 
+    float maxWeight = -1.0f
+);
+```
+<br><br>
+copy constructor
+```c++
+Inventory
+(
+    const Inventory& other
+);
+```
 
-
-
-
+<br><br>
+## Includes
+```c++
+#include <functional>
+#include <memory>
+#include "BaseItem.h"
+#include <vector>
+#include <string>
+```
 
 
 
