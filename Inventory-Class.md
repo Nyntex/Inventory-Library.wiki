@@ -1,7 +1,8 @@
-# Inventory
+# InventoryLib::Inventory
 
-**Description**
-
+´´´
+#include "Inventory.h"
+´´´
 
 
 
