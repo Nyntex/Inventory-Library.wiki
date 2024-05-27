@@ -41,9 +41,9 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual void | SortByName | bool ascending | Sorts the inventory using the sort function and checking the names. Ascending goes from a-z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByTag | bool ascending | Sorts the inventory using the sort function and checking the tags. Ascending goes from a->z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByStack | bool ascending | Sorts the inventory using the sort function and checking the current stack. Ascending goes from low->high, descending from high->low. If the inventory was already sorted it will use the cached version. |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItemsByComparison | std::function\<bool\><br>(const SharedPtrBaseItem& items) <br>comparison | Description |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItemsWithTag | std::string tag | Description |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItemsThatContain | std::string part | Description |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ByComparison | std::function\<bool\><br>(const SharedPtrBaseItem& items) <br>comparison | Description |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>WithTag | std::string tag | Description |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ThatContain | std::string part | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
