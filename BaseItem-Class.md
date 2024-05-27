@@ -8,14 +8,14 @@ This is the item that gets added to the inventory. You can choose to use it or i
 | const std::string | ID | "000000-000000-000000" | Identification string that gets set on construction. This is to identify items, if one item has the same id as another they should be the same item. |
 | const std::string | tag | "None" | The item tag or type. Used if inventories should only be able to carry specific item types. Gets set on construction and cannot be changed.|
 | const int | stackSize | 64 | Limits the amount of items each item stack can handle. Gets set on construction and cannot be changed. Don't set below 1! |
-| int | currentStack | 1 | The amount of items currently in the stack of items. If stackSize is reached no more items can be added. This limit is not enforced and can get ignored when setting the stack size directly. |
+| int | currentStack | 1 | The amount of items currently in the stack of items. If stackSize is reached no more items can be added. This limit is not enforced and can get ignored when setting the stack size directly. The string will either |
 | float | weightPerItem | 0.0f | If you require item weight this is the way to set it. This value is the weight a single item weighs and does **not** give the weight of the whole item stack |
  
 
 ## [ ](#BaseItem-Methods)Methods
 | Type | Definition | Parameter | Description |
 | ---- | ---------- | --------- | ----------- | 
-| virtual bool | IsValid const | - | returns rather or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
-| virtual bool | IsStackFull const | - | returns whether or not the currentStack equals exactly the max stack size. If you decided to go over the limit it's your own fault. |
-| virtual float | WeightOfStack const | - | returns the currentStack * [weightPerItem](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#BaseItem-Members). |
-| virtual std::string | GetAsString const | bool readable | returns this items information formatted in a string. Good for serialization. |
+| virtual bool const | IsValid | - | returns rather or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
+| virtual bool const | IsStackFull | - | returns whether or not the currentStack equals exactly the max stack size. If you decided to go over the limit it's your own fault. |
+| virtual float const | WeightOfStack | - | returns the currentStack * [weightPerItem](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#BaseItem-Members). |
+| virtual std::string const | GetAsString | bool readable | returns this items information formatted in a string. Good for serialization. |
