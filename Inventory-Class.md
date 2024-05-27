@@ -54,10 +54,10 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual bool const | HasItem | BaseItem* item, <br>int amount = 1 | Returns whether or not the inventory contains an equal item and at least the amount specified. First parameter can also be nullptr in order to know if their is an empty slot. |
 | public | virtual <br>std::vector\<int\> const | GetSlotsWithItem | BaseItem* item | Returns a vector with all slots that contain items that are equal to the given item. Can also be used to received all empty slots when giving a nullptr as parameter. |
 | public | virtual bool const | HasEnoughSpace<br>ToAddItem | BaseItem* item | Returns whether or not the inventory has space to add the given item. This takes the current stack of the parameter into consideration.  |
-| public | virtual bool | Name | - | Description |
-| public | virtual bool | Name | - | Description |
-| public | virtual bool | Name | - | Description |
-| public | virtual bool | Name | - | Description |
+| public | virtual int const | GetInventorySize | - | Returns the size of the items member. |
+| public | virtual bool const | IsInventoryFull | bool checkStacks = false | Returns if their is another empty slot if check stacks is false, otherwise it returns whether every stack is full or not. Also returns false if their is an empty slot. |
+| public | virtual bool const | IsItemInSlotValid | int slot | Returns false when the parameter is out of range of the inventory and when the item is either a nullptr or a broken item, like having a currentStack of \<1 |
+| public | virtual bool const | IsSlotValid | int slot | Returns whether or not the slot is in range or not. |
 
 
 
