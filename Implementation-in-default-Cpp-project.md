@@ -21,3 +21,31 @@ of property macros. In the end it should look somewhat like that:<br><br>
 ![Folder structure after the setup for external libraries in the testing application](https://github.com/Nyntex/Inventory-Library/assets/33361531/2e78c457-7957-428d-9727-4ed9e4d9de2e)
 <br><br>
 
+To make this more clear, in this case the library project and the testing application project are
+in the same solution, that's why the solution file is missing in this example, but we won't take
+advantage over this fact and we will not add the library project as a dependency.
+Now that the folders are setup we can open our project.<br><br>
+
+Before we start using the library we have to include it and tell the linker where to look for
+our library. But before we add it we should add some custom macros for our third party
+directories. For that click on the "View" and choose the "Property manager".
+<br><br>
+![PropertyManager](https://github.com/Nyntex/Inventory-Library/assets/33361531/1d405bfa-1af1-49ce-9c00-5dcb60d80319)
+<br><br>
+The Solution Explorer should vanish and instead you will see the
+Property Manager. There you right-click on the project and choose
+"Add New Project Property Sheet...", and choose a name, I chose
+"ThirdParty". In this newly created property you can now add three
+"User Macros".
+
+| Name | Value |
+| ---- | ----- |
+| ThirdPartyDir | $(ProjectDir)ThirdParty |
+| ThirdPartyLibDir | $(ThirdPartyDir)\Lib\$(Configuration)\$(Platform) |
+| ThirdPartyHeaderDir | $(ThirdPartyDir)\Header |
+
+<br><br>
+It should then look kind of like that:
+<br><br>
+
+![Property Page of "ThirdParty" Property Sheet with defined User Macros](https://github.com/Nyntex/Inventory-Library/assets/33361531/50d5e004-f8c5-40bf-8410-e8647c592f89)
