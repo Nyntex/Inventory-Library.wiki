@@ -14,20 +14,20 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | std::unique_ptr\<BaseItemVector\> | UniquePtrBaseItemVector |
 
 
-## Members
-| Accessability | Type | Name | Default Value | Description |
-| ---------- | ---- | ---- | ------------- | ----------- |
-| protected | int | maxSlots | -1 | Limits the amount of item slots available. Anything below 1 disables the limit. Once hte limit is reached no more new items can be added |
-| protected | bool | autoResize | false | Whether or not the inventory should resize itself up to the maxSlots or not. It will always keep some slots available until the inventory is full. |
-| protected | float | maxCarryWeight | -1.0f | Values below 0 disables this feature. The amount of weight the item should be able to carry until the |
-| protected | float | weight | 0.0f | The weight of the inventory itself, useful to resemble bags, chests etc. that each weigh a different amount |
-| protected | UniquePtrBaseItemVector | items | - | This is the actual inventory where all items lie. This inventory gets sorted and accessed whenever new items get added or items get removed. |
+## Protected Members
+| Type | Name | Default Value | Description |
+| ---- | ---- | ------------- | ----------- |
+| int | maxSlots | -1 | Limits the amount of item slots available. Anything below 1 disables the limit. Once hte limit is reached no more new items can be added |
+| bool | autoResize | false | Whether or not the inventory should resize itself up to the maxSlots or not. It will always keep some slots available until the inventory is full. |
+| float | maxCarryWeight | -1.0f | Values below 0 disables this feature. The amount of weight the item should be able to carry until the |
+| float | weight | 0.0f | The weight of the inventory itself, useful to resemble bags, chests etc. that each weigh a different amount |
+| UniquePtrBaseItemVector | items | - | This is the actual inventory where all items lie. This inventory gets sorted and accessed whenever new items get added or items get removed. |
 | protected | bool | lastNameSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory.  |
-| protected | UniquePtrBaseItemVector | itemsSortedByName | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
+| UniquePtrBaseItemVector | itemsSortedByName | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 | protected | bool | lastTagSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| protected | UniquePtrBaseItemVector | itemsSortedByTag | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
-| protected | bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| protected | UniquePtrBaseItemVector | itemsSortedByStack | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
+| UniquePtrBaseItemVector | itemsSortedByTag | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
+| bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
+| UniquePtrBaseItemVector | itemsSortedByStack | - | Holds an already sorted version of the inventory. This can be applied when sorting again. |
 
 ## Methods
 | Accessability | Type | Name | Parameter | Description |
