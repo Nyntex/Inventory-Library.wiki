@@ -41,11 +41,11 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual void | SortByName | bool ascending | Sorts the inventory using the sort function and checking the names. Ascending goes from a-z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByTag | bool ascending | Sorts the inventory using the sort function and checking the tags. Ascending goes from a->z, descending from z->a. If the inventory was already sorted it will use the cached version. |
 | public | virtual void | SortByStack | bool ascending | Sorts the inventory using the sort function and checking the current stack. Ascending goes from low->high, descending from high->low. If the inventory was already sorted it will use the cached version. |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ByComparison | std::function\<bool\><br>(const SharedPtrBaseItem& items) <br>comparison | Description |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>WithTag | std::string tag | Description |
-| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ThatContain | std::string part | Description |
-| public | virtual bool | Name | - | Description |
-| public | virtual bool | Name | - | Description |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ByComparison | std::function\<bool\><br>(const SharedPtrBaseItem& item) <br>comparison | Returns a vector with all items that meet the comparing function. |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>WithTag | std::string tag | Uses the GetAllItemsByComparison function. Returns a vector with all items that have this exact tag. |
+| public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ThatContain | std::string part | Uses the GetAllItemsByComparison function. Returns a vector with all items that contain the part parameter in their name, tag or ID. |
+| public | virtual void | MoveItemToSlot | int itemPos, int newItemPos | Places the item from itemPos into the slot of newItemPos and the item from newitemPos to itemPos. |
+| public | virtual void | ClearPresortedVectors | - | Helper function. Invalidates all presorted vectors. Gets automatically called when adding or removing items. |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
