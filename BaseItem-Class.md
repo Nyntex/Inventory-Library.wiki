@@ -52,14 +52,19 @@ BaseItem
 );
 ```
 
+<br><br>
 ## Available operator
-- operator==
-- operator!=
-- operator<
-- operator>
-- operator<=
-- operator>=
 
+```c++
+virtual bool operator== (const BaseItem& rhs);
+virtual bool operator!= (const BaseItem& rhs);
+virtual bool operator< (const BaseItem& rhs);
+virtual bool operator> (const BaseItem& rhs);
+virtual bool operator<= (const BaseItem& rhs);
+virtual bool operator>= (const BaseItem& rhs);
+```
+<br><br>
 ## Includes
-- \<string\>
-
+```c++
+#include <string>
+```
