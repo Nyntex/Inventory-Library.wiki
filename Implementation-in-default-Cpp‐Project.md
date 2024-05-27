@@ -1,3 +1,4 @@
+## Adding the files to your project
 To implement it you first should to make sure that you have what you need, if you want
 additional debugging it would make sense to have the debug version in addition to the
 release version of the library. The only thing that should change between these two is the
@@ -26,6 +27,8 @@ in the same solution, that's why the solution file is missing in this example, b
 advantage over this fact and we will not add the library project as a dependency.
 Now that the folders are setup we can open our project.<br><br>
 
+
+## (Optional) Adding macros for folder directories
 Before we start using the library we have to include it and tell the linker where to look for
 our library. But before we add it we should add some custom macros for our third party
 directories. For that click on the "View" and choose the "Property manager".
@@ -47,6 +50,27 @@ Property Manager. There you right-click on the project and choose
 <br><br>
 It should then look kind of like that:
 <br><br>
-
-![Property Page of "ThirdParty" Property Sheet with defined User Macros](https://github.com/Nyntex/Inventory-Library/assets/33361531/50d5e004-f8c5-40bf-8410-e8647c592f89)
+![Property Page of "ThirdParty" Property Sheet with defined User Macros](https://github.com/Nyntex/Inventory-Library/assets/33361531/67e2e4db-63ea-442b-9936-fd7ccf40248b)
 <br><br>
+
+## Linking the files
+After that we go back and open the solution explorer again to open the project properties.
+To do that open the property page of the project by right clicking it and clicking on "Properties". A new window should open and at the top in the drop down menus we want to choose
+"All Configurations" for our Configuration and "All Platforms" for our platforms. It should
+look something like that:
+
+![Property window in Visual Studio for the "Testing Application" project](https://github.com/Nyntex/Inventory-Library/assets/33361531/50d5e004-f8c5-40bf-8410-e8647c592f89)
+<br><br>
+In here we have to add the includes and Linker inputs. 
+
+| Property | Key | To Add |
+| :------: | --- | ------ |
+| VC++ Directories | Include Directories | $(ThirdPartyHeaderDir) |
+| VC++ Directories | Library Directories | $(ThirdPartyLibDir) |
+| C/C++ -> General | Additional Include Directories | $(ThirdPartyHeaderDir) <br> $(ThirdPartyLibDir) |
+| Linker -> General | Additional Library Directories | $(ThirdPartyLibDir) |
+| Linker -> Input | Additional Dependencies | $(ThirdPartyLibDir)\InventoryLib.lib |
+<br>
+As you can see in the last spot, it is important to declare the path and the file, otherwise it
+won't work. <br>Now the library is included and linked in the project and we can use it's header
+files "Inventory.h" and "BaseItem.h".
