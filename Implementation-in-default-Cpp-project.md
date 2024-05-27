@@ -41,7 +41,7 @@ Property Manager. There you right-click on the project and choose
 | Name | Value |
 | :--: | ----- |
 | ThirdPartyDir | $(ProjectDir)ThirdParty |
-| ThirdPartyLibDir | \$(ThirdPartyDir)\Lib\$(Configuration)\$(Platform) |
+| ThirdPartyLibDir | \\$(ThirdPartyDir)\Lib\\$(Configuration)\$(Platform) |
 | ThirdPartyHeaderDir | $(ThirdPartyDir)\Header |
 
 <br><br>
