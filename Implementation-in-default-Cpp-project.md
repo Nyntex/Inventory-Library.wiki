@@ -39,7 +39,7 @@ Property Manager. There you right-click on the project and choose
 "User Macros".
 
 | Name | Value |
-| ---- | ----- |
+| :--: | ----- |
 | ThirdPartyDir | $(ProjectDir)ThirdParty |
 | ThirdPartyLibDir | \$(ThirdPartyDir)\Lib\$(Configuration)\$(Platform) |
 | ThirdPartyHeaderDir | $(ThirdPartyDir)\Header |
