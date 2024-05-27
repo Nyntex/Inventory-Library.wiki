@@ -1,7 +1,10 @@
 # InventoryLib::Inventory
 
-`#include "Inventory.h"`
-
+```
+{
+#include "Inventory.h"
+}
+```
 
 
 
