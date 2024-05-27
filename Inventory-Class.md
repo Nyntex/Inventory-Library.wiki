@@ -7,6 +7,12 @@ Any object that should carry an inventory needs this as a variable. The inventor
 ```
 
 ## Typedefs
+| Original | Typedef |
+| -------- | ------- |
+| std::shared_ptr<BaseItem> | SharedPtrBaseItem |
+| std::vector<SharedPtrBaseItem> | BaseItemVector |
+| std::unique_ptr<BaseItemVector> | UniquePtrBaseItemVector |
+
 
 ## Members
 
