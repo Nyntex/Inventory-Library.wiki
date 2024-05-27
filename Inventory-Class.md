@@ -46,6 +46,12 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ThatContain | std::string part | Uses the GetAllItemsByComparison function. Returns a vector with all items that contain the part parameter in their name, tag or ID. |
 | public | virtual void | MoveItemToSlot | int itemPos, <br>int newItemPos | Places the item from itemPos into the slot of newItemPos and the item from newitemPos to itemPos. |
 | public | virtual void | ClearPresortedVectors | - | Helper function. Invalidates all presorted vectors. Gets automatically called when adding or removing items. |
+| public | virtual <br>SharedPtrBaseItem | GetItemInSlot | int slot | Returns the item in the given slot or null if the item does not exist or the given slot is out of range. |
+| public | virtual float | GetCurrentCarryingWeight | - | Only useful when using weight. Returns the total weight of all items combined. |
+| public | virtual std::string const | GetInventoryStructure | bool readable = true | Returns all items in the inventory as string. Good for validation that all items are showing. Can be used for serialization. |
+| public | virtual std::string | GetItemAsString | BaseItem item, <br>bool readable | Extended Call for [item.GetAsString](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#-methods) |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
