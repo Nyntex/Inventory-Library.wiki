@@ -25,7 +25,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | private | bool | lastNameSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory.  |
 | private | [UniquePtrBaseItemVector](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector) | itemsSortedByName | - | Description |
 | private | bool | lastTagSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| private | [UniquePtrBaseItemVector](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector | itemsSortedByTag | - | Description |
+| private | [UniquePtrBaseItemVector](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector) | itemsSortedByTag | - | Description |
 | private | bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
 | private | [UniquePtrBaseItemVector](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector) | itemsSortedByStack | - | Description |
 
