@@ -5,7 +5,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 #include "BaseItem.h"
 ```
 <br><br>
-## [ ](#BaseItem-Members)Members
+## [ ](#BaseItem-Members)Public Members
 | Type | Definition | Default Value | Description |
 | ---- | ---------- | ------------- | ----------- |
 | std::string | name | "None" | Can be used to identify items or to show in-game. Can be changed. Items with different Names but same IDs can't be stacked |
@@ -16,7 +16,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 | float | weightPerItem | 0.0f | If you require item weight this is the way to set it. This value is the weight a single item weighs and does **not** give the weight of the whole item stack |
  
 <br><br>
-## [ ](#BaseItem-Methods)Methods
+## [ ](#BaseItem-Methods)Public Methods
 | Type | Definition | Parameter | Description |
 | ---- | ---------- | --------- | ----------- | 
 | bool const | IsValid | - | returns whether or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
