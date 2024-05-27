@@ -37,7 +37,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual bool | AddItemInSlot | BaseItem* item, int slot | Tries to add the item to the given slot. If the slot already contains the same item it tries to increase it's stack. If the item stack that gets put in is too big for the slot it does not get added. Returns whether or not the item was added or not. |
 | public | virtual bool | RemoveItem | BaseItem* item, int amount = -1 | Tries to remove an equal item to that given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove given item and amount. |
 | public | virtual bool | RemoveItemInSlot | int slot, int amount = -1 | Tries to remove the item in the slot given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove item in that slot and amount. |
-| public | virtual bool | Name | - | Description |
+| public | virtual void | Sort | [-](std::function\<bool(const SharedPtrBaseItem&, const SharedPtrBaseItem&)\> comparison, bool ascending) | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
