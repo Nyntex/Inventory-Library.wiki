@@ -44,7 +44,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ByComparison | std::function\<bool\><br>(const SharedPtrBaseItem& item) <br>comparison | Returns a vector with all items that meet the comparing function. |
 | public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>WithTag | std::string tag | Uses the GetAllItemsByComparison function. Returns a vector with all items that have this exact tag. |
 | public | virtual std::vector<br>\<SharedPtrBaseItem\> | GetAllItems<br>ThatContain | std::string part | Uses the GetAllItemsByComparison function. Returns a vector with all items that contain the part parameter in their name, tag or ID. |
-| public | virtual void | MoveItemToSlot | int itemPos, int newItemPos | Places the item from itemPos into the slot of newItemPos and the item from newitemPos to itemPos. |
+| public | virtual void | MoveItemToSlot | int itemPos, <br>int newItemPos | Places the item from itemPos into the slot of newItemPos and the item from newitemPos to itemPos. |
 | public | virtual void | ClearPresortedVectors | - | Helper function. Invalidates all presorted vectors. Gets automatically called when adding or removing items. |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
