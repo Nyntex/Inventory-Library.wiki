@@ -30,7 +30,28 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | private | UniquePtrBaseItemVector | itemsSortedByStack | - | Description |
 
 ## Methods
-
+| Accessability | Type | Name | Parameter | Description |
+| ------------- | ---- | ---- | ------------- | ----------- |
+| public | virtual bool | SetSlotCount | int newSlotCount | Changes the amount of items in the inventory. When Auto-Resize is enabled this won't work properly, also this can not change the value in the maxSlots variable. This is used when the player can unlock new slots, this way the inventory can both show the max amount of slots as well as the available slots. Best to not use Auto-Resize with this. Return whether resizing succeded or was not possible. |
+| public | virtual bool | AddItem | BaseItem* item | Adds the item to wherever possible. It first tries to add it to an existing item stack of the same item and if that is not possible it will create a new item stack. Returns whether it added the item or not. |
+| public | virtual bool | AddItemInSlot | BaseItem* item, int slot | Tries to add the item to the given slot. If the slot already contains the same item it tries to increase it's stack. If the item stack that gets put in is too big for the slot it does not get added. Returns whether or not the item was added or not. |
+| public | virtual bool | RemoveItem | BaseItem* item, int amount = -1 | Tries to remove an equal item to that given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove given item and amount. |
+| public | virtual bool | RemoveItemInSlot | int slot, int amount = -1 | Tries to remove the item in the slot given as parameter. If amount is above -1 it tries to remove only a certain amount from the item stack. Returns whether or not it was possible to remove item in that slot and amount. |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
+| public | virtual bool | Name | - | Description |
 
 
 
