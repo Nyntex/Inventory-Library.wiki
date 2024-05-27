@@ -21,13 +21,13 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | private | bool | autoResize | false | Whether or not the inventory should resize itself up to the maxSlots or not. It will always keep some slots available until the inventory is full. |
 | private | float | maxCarryWeight | -1.0f | Values below 0 disables this feature. The amount of weight the item should be able to carry until the |
 | private | float | weight | 0.0f | The weight of the inventory itself, useful to resemble bags, chests etc. that each weigh a different amount |
-| private | UniquePtrBaseItemVector | items | - | This is the actual inventory where all items lie. This inventory gets sorted and accessed whenever new items get added or items get removed. |
+| private | [ ](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector | items | - | This is the actual inventory where all items lie. This inventory gets sorted and accessed whenever new items get added or items get removed. |
 | private | bool | lastNameSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory.  |
-| private | UniquePtrBaseItemVector | itemsSortedByName | - | Description |
+| private | [ ](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector | itemsSortedByName | - | Description |
 | private | bool | lastTagSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| private | UniquePtrBaseItemVector | itemsSortedByTag | - | Description |
+| private | [ ](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector | itemsSortedByTag | - | Description |
 | private | bool | lastStackSortWasAscending | false | This variable is used to know if the current sort is the same as what we sorted before and if it was we can use the already sorted version instead of having to resort the inventory. We trade speed for memory. |
-| private | UniquePtrBaseItemVector | itemsSortedByStack | - | Description |
+| private | [ ](https://github.com/Nyntex/Inventory-Library/wiki/Inventory-Class#Inventory-UniquePtrBaseItemVector)UniquePtrBaseItemVector | itemsSortedByStack | - | Description |
 
 ## Methods
 
