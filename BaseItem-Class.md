@@ -4,7 +4,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 ```c++
 #include "BaseItem.h"
 ```
-
+<br><br>
 ## [ ](#BaseItem-Members)Members
 | Type | Definition | Default Value | Description |
 | ---- | ---------- | ------------- | ----------- |
@@ -15,11 +15,51 @@ This is the item that gets added to the inventory. You can choose to use it or i
 | int | currentStack | 1 | The amount of items currently in the stack of items. If stackSize is reached no more items can be added. This limit is not enforced and can get ignored when setting the stack size directly. The string will either |
 | float | weightPerItem | 0.0f | If you require item weight this is the way to set it. This value is the weight a single item weighs and does **not** give the weight of the whole item stack |
  
-
+<br><br>
 ## [ ](#BaseItem-Methods)Methods
 | Type | Definition | Parameter | Description |
 | ---- | ---------- | --------- | ----------- | 
-| virtual bool const | IsValid | - | returns whether or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
+| bool const | IsValid | - | returns whether or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
 | virtual bool const | IsStackFull | - | returns whether or not the currentStack equals exactly the max stack size. If you decided to go over the limit it's your own fault. |
 | virtual float const | WeightOfStack | - | returns the currentStack * [weightPerItem](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#BaseItem-Members). |
 | virtual std::string const | GetAsString | bool readable | returns this items information formatted in a string. Good for serialization. Either you get it as one straight line or seperated with the new line operator. |
+
+<br><br>
+## Constructors
+default constructor
+```c++
+BaseItem(); 
+```
+<br><br>
+copy constructor
+```c++
+BaseItem
+(
+    const BaseItem& other
+);
+```
+<br><br>
+constructor with arguments
+```c++
+BaseItem
+(
+    std::string newName, 
+    std::string newTag,
+    std::string newID, 
+    int newStackSize = 50, 
+    int newCurrentStack = 1, 
+    float newWeightPerItem = 0.f
+);
+```
+
+## Available operator
+- operator==
+- operator!=
+- operator<
+- operator>
+- operator<=
+- operator>=
+
+## Includes
+- \<string\>
+
