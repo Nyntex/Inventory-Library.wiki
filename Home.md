@@ -2,8 +2,8 @@
 This is the wiki for all your referencing needs 
 
 ## Guides
-- [Implementing the library into a default C++ project]()
-- [Implementing the library into an Unreal Engine project]()
+- [Implementing the library into a default C++ project](https://github.com/Nyntex/Inventory-Library/wiki/Implementation-in-default-Cpp%E2%80%90Project)
+- [Implementing the library into an Unreal Engine project](https://github.com/Nyntex/Inventory-Library/wiki/Implementation-in-Unreal-Engine-Module)
 
 ## Features
 - Adding And Removing Items
