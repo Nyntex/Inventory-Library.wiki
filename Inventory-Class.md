@@ -53,7 +53,7 @@ Any object that should carry an inventory needs this as a variable. The inventor
 | public | virtual std::vector<br>\<int\> const | FindItem | BaseItem* item, <br>bool allowFullStacks = true | Tries to find items that equal the given item, ignoring the current amount of items on that stack. Returns an empty vector when no matching item was found. |
 | public | virtual bool const | HasItem | BaseItem* item, <br>int amount = 1 | Returns whether or not the inventory contains an equal item and at least the amount specified. First parameter can also be nullptr in order to know if their is an empty slot. |
 | public | virtual <br>std::vector\<int\> const | GetSlotsWithItem | BaseItem* item | Returns a vector with all slots that contain items that are equal to the given item. Can also be used to received all empty slots when giving a nullptr as parameter. |
-| public | virtual bool const | HasEnoughSpaceToAddItem | BaseItem* item | Returns whether or not the inventory has space to add the given item. This takes the current stack of the parameter into consideration.  |
+| public | virtual bool const | HasEnoughSpace<br>ToAddItem | BaseItem* item | Returns whether or not the inventory has space to add the given item. This takes the current stack of the parameter into consideration.  |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
 | public | virtual bool | Name | - | Description |
