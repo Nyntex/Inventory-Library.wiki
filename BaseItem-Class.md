@@ -5,7 +5,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 #include "BaseItem.h"
 ```
 <br><br>
-## [ ](#BaseItem-Members)Public Members
+## Public Members
 | Type | Definition | Default Value | Description |
 | ---- | ---------- | ------------- | ----------- |
 | std::string | name | "None" | Can be used to identify items or to show in-game. Can be changed. Items with different Names but same IDs can't be stacked |
@@ -21,7 +21,7 @@ This is the item that gets added to the inventory. You can choose to use it or i
 | ---- | ---------- | --------- | ----------- | 
 | bool const | IsValid | - | returns whether or not the item has valid data like the current stack is above 0 and that it's pointer is not null|
 | virtual bool const | IsStackFull | - | returns whether or not the currentStack equals exactly the max stack size. If you decided to go over the limit it's your own fault. |
-| virtual float const | WeightOfStack | - | returns the currentStack * [weightPerItem](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#BaseItem-Members). |
+| virtual float const | WeightOfStack | - | returns the currentStack * [weightPerItem](https://github.com/Nyntex/Inventory-Library/wiki/BaseItem-Class#Public_Members). |
 | virtual std::string const | GetAsString | bool readable | returns this items information formatted in a string. Good for serialization. Either you get it as one straight line or seperated with the new line operator. |
 
 <br><br>
